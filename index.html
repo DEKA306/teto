@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>분리수거단</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-screen">
+        <div id="timer-display">
+            <div id="time-text">남은 시간: <span id="time-left">01:00</span></div>
+            <div id="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+        </div>
+
+        <div id="score-board" style="display: none;">
+            SCORE: <span id="score">0</span>
+        </div>
+
+        <div id="lobby">
+            <h1>분리수거 챌린지</h1>
+            <div id="high-score-display">최고 점수: 0</div>
+            <div class="volume-control">
+                <label for="volume-slider">🎵 볼륨 </label>
+                <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="0.5">
+            </div>
+            <button id="start-button">게임 시작</button>
+            <div class="controls-guide">
+                <p>⬅️ 왼쪽 : 캔 | 오른쪽 : 병 ➡️</p>
+            </div>
+        </div>
+
+        <img src="assets/캔 쓰레기통.png" id="bin-can" class="bin">
+        <img src="assets/병 쓰레기통.png" id="bin-bottle" class="bin">
+        <img src="assets/테토 캔.png" id="character">
+        
+        <div id="item-container">
+            <img src="" id="current-item">
+        </div>
+    </div>
+
+    <audio id="bgm" src="assets/bgm.mp3"></audio>
+    <script src="game.js"></script>
+    <audio id="sfx-can" src="assets/캔.wav" preload="auto"></audio>
+<audio id="sfx-bottle" src="assets/병.wav" preload="auto"></audio>
+</body>
+</html>
